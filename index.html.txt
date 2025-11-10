@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOLO代码与软件展示</title>
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdn.bootcdn.net/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; padding: 20px; max-width: 1200px; margin: 0 auto; }
+        .container { margin-top: 30px; }
+        .section { margin-bottom: 40px; padding: 20px; border-radius: 8px; background: #f8f9fa; }
+        h1, h2 { color: #333; margin-bottom: 20px; }
+        .download-btn { display: inline-block; padding: 12px 24px; background: #28a745; color: white; text-decoration: none; border-radius: 4px; margin-top: 10px; }
+        .download-btn:hover { background: #218838; }
+        pre { padding: 20px; border-radius: 6px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>YOLO目标检测 - 代码与软件展示</h1>
+
+    <!-- 你的YOLO代码展示 -->
+    <div class="container">
+        <div class="section">
+            <h2>YOLO目标检测代码</h2>
+            <pre><code class="language-python">
+from ultralytics import YOLO
+
+model = YOLO("yolo11n.pt")
+model.predict(
+    source=r"D:\山东英才学院大学生科研专项",
+    save=False,
+    show=True,
+)
+            </code></pre>
+        </div>
+
+        <!-- EXE软件下载区域 -->
+        <div class="section">
+            <h2>YOLO目标检测软件下载</h2>
+            <p>点击下方按钮，下载YOLO目标检测EXE软件：</p >
+            <!-- 只需把"YOLO目标检测.exe"改成你的实际EXE文件名，和HTML放同一文件夹即可 -->
+            <a href=" " class="download-btn" download="YOLO目标检测.exe">点击下载EXE软件</a >
+            <p style="margin-top: 10px; color: #666;">提示：下载后请确认文件安全，运行前确保已安装必要依赖</p >
+        </div>
+    </div>
+</body>
+</html>
